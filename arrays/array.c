@@ -22,5 +22,10 @@ int main()
     //We can print out the whole string here
     printf("%s\n", str);
 
+    //Address of the element 6 is taken and its value is assigned to substr
+    char *substr = &str[5];
+    printf("%s\n is the the 6th element", substr);
+    //I know it was not necessary
+
     return EXIT_SUCCESS;
 }
